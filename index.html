@@ -102,4 +102,156 @@
             border-radius: 30px;
             text-decoration: none;
             font-size: 12px;
-            font-weight: 60
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        .button:hover {
+            border-color: #E63946;
+            color: #E63946;
+        }
+        .button.primary {
+            background-color: #E63946;
+            border-color: #E63946;
+            color: #ffffff;
+        }
+        .button.primary:hover {
+            background-color: #1D1E22;
+            border-color: #1D1E22;
+            color: #ffffff;
+        }
+        /* Sezioni Spotlight alternati */
+        .spotlight {
+            display: flex;
+            min-height: 400px;
+        }
+        .spotlight.orient-right {
+            flex-direction: row-reverse;
+        }
+        .spotlight .content {
+            width: 65%;
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            box-sizing: border-box;
+        }
+        .spotlight .image {
+            width: 35%;
+            background-color: #f4f4f4;
+            overflow: hidden;
+        }
+        .spotlight h3 {
+            font-size: 26px;
+            font-weight: 300;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        /* Wrapper centrato */
+        .wrapper {
+            padding: 70px 40px;
+            text-align: center;
+        }
+        .inner {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        /* Footer minimalista */
+        footer {
+            padding: 50px 20px;
+            text-align: center;
+            font-size: 13px;
+            color: #777777;
+            background-color: #ffffff;
+        }
+        /* Responsive */
+        @media (max-width: 768px) {
+            header { flex-direction: column; padding: 15px; }
+            nav { margin-top: 10px; }
+            nav a { margin: 0 8px; }
+            .banner, .spotlight, .spotlight.orient-right { flex-direction: column; }
+            .banner .content, .spotlight .content { width: 100%; padding: 40px 20px; }
+            .banner .image, .spotlight .image { width: 100%; height: 300px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Urban<span>Stride</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="chi-siamo.html">Chi siamo</a>
+            <a href="prodotti.html">Prodotti e Servizi</a>
+            <a href="contatti.html">Contatti</a>
+        </nav>
+    </header>
+
+    <div id="wrapper" class="divided">
+
+        <!-- Banner principale -->
+        <section class="banner">
+            <div class="content">
+                <h2>Corri oltre i tuoi limiti, ogni giorno.</h2>
+                <p class="major">Abbigliamento sportivo tecnico, calzature da corsa ad alte prestazioni e accessori ergonomici per gli sportivi urbani.</p>
+                <a href="prodotti.html" class="button primary">Esplora il catalogo</a>
+            </div>
+            <div class="image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsjH5o76sg8zu_I7aSa0PEOqt6kxzBrar5SYEIaM0aqg&s=10" alt="Corsa urbana">
+            </div>
+        </section>
+
+        <!-- Panoramica attività -->
+        <section class="wrapper">
+            <div class="inner">
+                <h2>La nostra attività</h2>
+                <p>UrbanStride S.r.l. è un'azienda italiana con sede a Prato che opera nel commercio al dettaglio ed e-commerce di attrezzatura tecnica per la corsa su strada e l'allenamento in palestra.</p>
+            </div>
+        </section>
+
+        <!-- Prodotto di punta 1 (Spotlight) -->
+        <section class="spotlight orient-right">
+            <div class="content">
+                <h3>1. Scarpe da running "AeroPulse"</h3>
+                <p>Calzature ammortizzate progettate per lunghe distanze su asfalto.</p>
+                <a href="prodotti.html" class="button">Vedi scheda tecnica</a>
+            </div>
+            <div class="image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaLOf5lYTvGk2wZK7hjejSfFKWR_SSUzn20gqDpCz4zw&s=10" alt="Scarpe AeroPulse">
+            </div>
+        </section>
+
+        <!-- Prodotto di punta 2 (Spotlight) -->
+        <section class="spotlight">
+            <div class="content">
+                <h3>2. Maglia termica "DryFlow"</h3>
+                <p>T-shirt traspirante a rapida asciugatura realizzata con tessuti tecnici selezionati a Prato.</p>
+                <a href="prodotti.html" class="button">Vedi scheda tecnica</a>
+            </div>
+            <div class="image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP0MzTG-R_soXscKp8HXidVqRctF6Kq0J8woIgsGt5PA&s=10" alt="Maglia DryFlow">
+            </div>
+        </section>
+
+        <!-- Prodotto di punta 3 (Spotlight) -->
+        <section class="spotlight orient-right">
+            <div class="content">
+                <h3>3. Smartwatch sportivo "TrackPro V2"</h3>
+                <p>Orologio GPS con monitoraggio continuo del battito cardiaco e del sonno.</p>
+                <a href="prodotti.html" class="button">Vedi scheda tecnica</a>
+            </div>
+            <div class="image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIk7V0JNB9VH7upFCx_QIvjgpMJifcFnhLdMg8BjL8gA&s=10" alt="Smartwatch TrackPro V2">
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>UrbanStride S.r.l. - Via Roma 142, 59100 Prato (PO) - P.IVA 01234567890</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
