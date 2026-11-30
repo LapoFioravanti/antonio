@@ -5,133 +5,104 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UrbanStride S.r.l. - Home</title>
     <style>
+        /* Stile ispirato a Story by HTML5 UP: modulare, tipografia leggera, sezioni divise e pulsanti arrotondati */
         body {
-            font-family: Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
+            background-color: #ffffff;
             color: #1D1E22;
-            line-height: 1.6;
+            line-height: 1.75;
+            font-weight: 300;
         }
+        /* Navigazione fissa minimalista */
         header {
-            background-color: #1D1E22;
-            color: #ffffff;
-            padding: 15px 20px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #eeeeee;
+            padding: 15px 40px;
             position: sticky;
             top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
         header h1 {
             margin: 0;
-            color: #E63946;
-            font-size: 24px;
+            font-size: 20px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #1D1E22;
         }
-        nav {
-            margin-top: 10px;
+        header h1 span {
+            color: #E63946;
         }
         nav a {
-            color: #ffffff;
+            color: #1D1E22;
             text-decoration: none;
-            margin-right: 15px;
-            font-weight: bold;
+            margin-left: 25px;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
         }
         nav a:hover {
             color: #E63946;
         }
-        main {
-            max-width: 1000px;
-            margin: 20px auto;
-            padding: 20px;
-            background-color: #ffffff;
+        /* Wrapper diviso in sezioni con bordo sottile */
+        .divided > section {
+            border-bottom: 1px solid #eeeeee;
         }
-        .hero {
+        /* Banner 50/50 */
+        .banner {
+            display: flex;
+            min-height: 75vh;
+        }
+        .banner .content {
+            width: 50%;
+            padding: 80px 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            box-sizing: border-box;
+        }
+        .banner .image {
+            width: 50%;
             background-color: #1D1E22;
             color: #ffffff;
-            padding: 30px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             text-align: center;
+            padding: 40px;
+            box-sizing: border-box;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+        h2 {
+            font-size: 36px;
+            font-weight: 300;
+            line-height: 1.2;
+            margin-top: 0;
             margin-bottom: 20px;
         }
-        .hero h2 {
-            color: #E63946;
-            margin-top: 0;
+        p.major {
+            font-size: 18px;
+            color: #555555;
+            margin-bottom: 30px;
         }
-        .btn {
+        /* Pulsanti stile Story */
+        .button {
             display: inline-block;
-            background-color: #E63946;
-            color: #ffffff;
-            padding: 10px 20px;
+            border: 1px solid #1D1E22;
+            background-color: transparent;
+            color: #1D1E22;
+            padding: 12px 32px;
+            border-radius: 30px;
             text-decoration: none;
-            font-weight: bold;
-            margin-top: 10px;
-        }
-        .prodotto-box {
-            border: 1px solid #cccccc;
-            padding: 15px;
-            margin-bottom: 15px;
-        }
-        .prodotto-box h3 {
-            margin-top: 0;
-            color: #E63946;
-        }
-        footer {
-            background-color: #1D1E22;
-            color: #ffffff;
-            text-align: center;
-            padding: 15px;
-            margin-top: 20px;
-            font-size: 14px;
-        }
-    </style>
-</head>
-<body>
-
-    <header>
-        <h1>UrbanStride S.r.l.</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="chi-siamo.html">Chi siamo</a>
-            <a href="prodotti.html">Prodotti e Servizi</a>
-            <a href="contatti.html">Contatti</a>
-        </nav>
-    </header>
-
-    <main>
-        <section class="hero">
-            <h2>Corri oltre i tuoi limiti, ogni giorno.</h2>
-            <p>Abbigliamento sportivo tecnico, calzature da corsa ad alte prestazioni e accessori ergonomici per gli sportivi urbani.</p>
-            <a href="prodotti.html" class="btn">Esplora il catalogo</a>
-        </section>
-
-        <section>
-            <h2>La nostra attività</h2>
-            <p>UrbanStride S.r.l. è un'azienda italiana con sede a Prato che opera nel commercio al dettaglio ed e-commerce di attrezzatura tecnica per la corsa su strada e l'allenamento in palestra.</p>
-        </section>
-
-        <section>
-            <h2>I nostri prodotti di punta</h2>
-
-            <div class="prodotto-box">
-                <h3>1. Scarpe da running "AeroPulse"</h3>
-                <p>[Segnaposto Immagine: Scarpe AeroPulse]</p>
-                <p>Calzature ammortizzate progettate per lunghe distanze su asfalto.</p>
-            </div>
-
-            <div class="prodotto-box">
-                <h3>2. Maglia termica "DryFlow"</h3>
-                <p>[Segnaposto Immagine: Maglia DryFlow]</p>
-                <p>T-shirt traspirante a rapida asciugatura realizzata con tessuti tecnici selezionati a Prato.</p>
-            </div>
-
-            <div class="prodotto-box">
-                <h3>3. Smartwatch sportivo "TrackPro V2"</h3>
-                <p>[Segnaposto Immagine: Smartwatch TrackPro V2]</p>
-                <p>Orologio GPS con monitoraggio continuo del battito cardiaco e del sonno.</p>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p>UrbanStride S.r.l. - Via Roma 142, 59100 Prato (PO) - P.IVA 01234567890</p>
-    </footer>
-
-</body>
-</html>
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform
