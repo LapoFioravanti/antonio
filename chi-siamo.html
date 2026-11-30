@@ -6,68 +6,146 @@
     <title>UrbanStride S.r.l. - Chi siamo</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
+            background-color: #ffffff;
             color: #1D1E22;
-            line-height: 1.6;
+            line-height: 1.75;
+            font-weight: 300;
         }
         header {
-            background-color: #1D1E22;
-            color: #ffffff;
-            padding: 15px 20px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #eeeeee;
+            padding: 15px 40px;
             position: sticky;
             top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
         header h1 {
             margin: 0;
-            color: #E63946;
-            font-size: 24px;
+            font-size: 20px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #1D1E22;
         }
-        nav {
-            margin-top: 10px;
+        header h1 span {
+            color: #E63946;
         }
         nav a {
-            color: #ffffff;
+            color: #1D1E22;
             text-decoration: none;
-            margin-right: 15px;
-            font-weight: bold;
+            margin-left: 25px;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
         }
         nav a:hover {
             color: #E63946;
         }
-        main {
-            max-width: 1000px;
-            margin: 20px auto;
-            padding: 20px;
-            background-color: #ffffff;
+        .divided > section {
+            border-bottom: 1px solid #eeeeee;
+        }
+        .wrapper {
+            padding: 70px 40px;
+            text-align: center;
+        }
+        .inner {
+            max-width: 900px;
+            margin: 0 auto;
         }
         h2 {
-            color: #E63946;
-            border-bottom: 2px solid #1D1E22;
-            padding-bottom: 5px;
+            font-size: 34px;
+            font-weight: 300;
+            margin-top: 0;
+            margin-bottom: 20px;
         }
-        .box-evidenza {
+        p.major {
+            font-size: 18px;
+            color: #555555;
+        }
+        /* Spotlight */
+        .spotlight {
+            display: flex;
+            min-height: 380px;
+        }
+        .spotlight .content {
+            width: 60%;
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: left;
+            box-sizing: border-box;
+        }
+        .spotlight .image {
+            width: 40%;
             background-color: #f4f4f4;
-            border-left: 4px solid #E63946;
-            padding: 15px;
-            margin: 15px 0;
+            color: #666666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+            box-sizing: border-box;
+            font-size: 13px;
+        }
+        /* Griglia Items stile Story */
+        .items {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 40px;
+            border-top: 1px solid #eeeeee;
+            border-left: 1px solid #eeeeee;
+        }
+        .items section {
+            width: 33.33%;
+            box-sizing: border-box;
+            padding: 40px 30px;
+            border-right: 1px solid #eeeeee;
+            border-bottom: 1px solid #eeeeee;
+            text-align: center;
+        }
+        .items h3 {
+            font-size: 20px;
+            font-weight: 400;
+            color: #E63946;
+            margin-top: 0;
+        }
+        /* Blockquote stile Story */
+        blockquote {
+            border-left: 3px solid #E63946;
+            padding-left: 20px;
+            font-style: italic;
+            font-size: 20px;
+            margin: 30px auto;
+            max-width: 650px;
+            text-align: left;
         }
         footer {
-            background-color: #1D1E22;
-            color: #ffffff;
+            padding: 50px 20px;
             text-align: center;
-            padding: 15px;
-            margin-top: 20px;
-            font-size: 14px;
+            font-size: 13px;
+            color: #777777;
+        }
+        @media (max-width: 768px) {
+            header { flex-direction: column; padding: 15px; }
+            nav { margin-top: 10px; }
+            nav a { margin: 0 8px; }
+            .spotlight { flex-direction: column; }
+            .spotlight .content, .spotlight .image { width: 100%; padding: 40px 20px; }
+            .items section { width: 100%; }
         }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>UrbanStride S.r.l.</h1>
+        <h1>Urban<span>Stride</span></h1>
         <nav>
             <a href="index.html">Home</a>
             <a href="chi-siamo.html">Chi siamo</a>
@@ -76,34 +154,56 @@
         </nav>
     </header>
 
-    <main>
-        <section>
-            <h2>La nostra storia</h2>
-            <p>UrbanStride S.r.l. nasce con l'obiettivo di offrire agli sportivi tra i 18 e i 45 anni attrezzatura affidabile, resistente e curata nel design. Operiamo su tutto il territorio nazionale attraverso il nostro store online e il nostro punto vendita flagship situato nel cuore del distretto tessile di Prato.</p>
-        </section>
+    <div id="wrapper" class="divided">
 
-        <section>
-            <h2>Il legame con il territorio di Prato</h2>
-            <p>A differenza delle grandi catene generaliste, sfruttiamo la storica esperienza tessile del territorio pratese per selezionare e sviluppare tessuti tecnici traspiranti e innovativi. Ogni capo viene testato sul campo da preparatori atletici per garantire il massimo comfort sia nella corsa su asfalto che in palestra.</p>
-        </section>
-
-        <section>
-            <h2>I nostri valori e punti di forza</h2>
-            <ul>
-                <li><strong>Qualità e durata:</strong> Prodotti pensati per durare nel tempo con un ottimo rapporto qualità-prezzo.</li>
-                <li><strong>Consulenza personalizzata:</strong> Analisi del tipo di appoggio per consigliare la scarpa più adatta a prevenire infortuni.</li>
-                <li><strong>Efficienza logistica:</strong> Spedizioni rapide in 24 ore in tutta Italia e servizio di reso gratuito.</li>
-            </ul>
-
-            <div class="box-evidenza">
-                <p><strong>La nostra missione:</strong> "Corri oltre i tuoi limiti, ogni giorno."</p>
+        <!-- La nostra storia -->
+        <section class="wrapper">
+            <div class="inner">
+                <h2>La nostra storia</h2>
+                <p class="major">UrbanStride S.r.l. nasce con l'obiettivo di offrire agli sportivi tra i 18 e i 45 anni attrezzatura affidabile, resistente e curata nel design. Operiamo su tutto il territorio nazionale attraverso il nostro store online e il nostro punto vendita flagship situato nel cuore del distretto tessile di Prato.</p>
+                <blockquote><strong>La nostra missione:</strong> "Corri oltre i tuoi limiti, ogni giorno."</blockquote>
             </div>
         </section>
-    </main>
 
-    <footer>
-        <p>UrbanStride S.r.l. - Via Roma 142, 59100 Prato (PO) - P.IVA 01234567890</p>
-    </footer>
+        <!-- Il legame con Prato -->
+        <section class="spotlight">
+            <div class="content">
+                <h2>Il legame con il territorio di Prato</h2>
+                <p>A differenza delle grandi catene generaliste, sfruttiamo la storica esperienza tessile del territorio pratese per selezionare e sviluppare tessuti tecnici traspiranti e innovativi. Ogni capo viene testato sul campo da preparatori atletici per garantire il massimo comfort sia nella corsa su asfalto che in palestra.</p>
+            </div>
+            <div class="image">
+                [Segnaposto Immagine: Distretto Tessile Prato]
+            </div>
+        </section>
+
+        <!-- Valori e punti di forza -->
+        <section class="wrapper">
+            <div class="inner">
+                <h2>I nostri valori e punti di forza</h2>
+                
+                <div class="items">
+                    <section>
+                        <h3>Qualità e durata</h3>
+                        <p>Prodotti pensati per durare nel tempo con un ottimo rapporto qualità-prezzo.</p>
+                    </section>
+                    <section>
+                        <h3>Consulenza personalizzata</h3>
+                        <p>Analisi del tipo di appoggio per consigliare la scarpa più adatta a prevenire infortuni.</p>
+                    </section>
+                    <section>
+                        <h3>Efficienza logistica</h3>
+                        <p>Spedizioni rapide in 24 ore in tutta Italia e servizio di reso gratuito.</p>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>UrbanStride S.r.l. - Via Roma 142, 59100 Prato (PO) - P.IVA 01234567890</p>
+        </footer>
+
+    </div>
 
 </body>
 </html>
