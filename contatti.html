@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanStride S.r.l. - Contatti</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #1D1E22;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #1D1E22;
+            color: #ffffff;
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+        }
+        header h1 {
+            margin: 0;
+            color: #E63946;
+            font-size: 24px;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #E63946;
+        }
+        main {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #ffffff;
+        }
+        h2 {
+            color: #E63946;
+            border-bottom: 2px solid #1D1E22;
+            padding-bottom: 5px;
+        }
+        .info-contatti {
+            background-color: #f4f4f4;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 600px;
+        }
+        label {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        input, select, textarea {
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #cccccc;
+            font-family: Arial, sans-serif;
+        }
+        button {
+            background-color: #E63946;
+            color: #ffffff;
+            border: none;
+            padding: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #1D1E22;
+        }
+        footer {
+            background-color: #1D1E22;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>UrbanStride S.r.l.</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="chi-siamo.html">Chi siamo</a>
+            <a href="prodotti.html">Prodotti e Servizi</a>
+            <a href="contatti.html">Contatti</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Assistenza Clienti e Punto Vendita</h2>
+            <div class="info-contatti">
+                <p><strong>Sede e Flagship Store:</strong> Via Roma 142, 59100 Prato (PO)</p>
+                <p><strong>Telefono:</strong> 0574 123456</p>
+                <p><strong>Email:</strong> info@urbanstride-esempio.it</p>
+                <p><strong>Orari di apertura negozio:</strong><br>
+                Lunedì: 15:30 - 19:30<br>
+                Martedì - Sabato: 09:30 - 13:00 / 15:30 - 19:30<br>
+                Domenica: Chiuso</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Inviaci una richiesta</h2>
+            <p>Compila il modulo sottostante per richiedere informazioni sui prodotti, prenotare una consulenza per le scarpe o ricevere supporto sugli ordini online.</p>
+            
+            <form action="#" method="post">
+                <label for="nome">Nome e Cognome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Indirizzo Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="oggetto">Motivo della richiesta:</label>
+                <select id="oggetto" name="oggetto">
+                    <option value="info">Informazioni sui prodotti</option>
+                    <option value="consulenza">Prenotazione consulenza scarpe</option>
+                    <option value="ordini">Assistenza ordini e resi</option>
+                    <option value="altro">Altro</option>
+                </select>
+
+                <label for="messaggio">Messaggio:</label>
+                <textarea id="messaggio" name="messaggio" rows="5" required></textarea>
+
+                <button type="submit">Invia messaggio</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>UrbanStride S.r.l. - Via Roma 142, 59100 Prato (PO) - P.IVA 01234567890</p>
+    </footer>
+
+</body>
+</html>
