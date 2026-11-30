@@ -6,87 +6,160 @@
     <title>UrbanStride S.r.l. - Prodotti e Servizi</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
+            background-color: #ffffff;
             color: #1D1E22;
-            line-height: 1.6;
+            line-height: 1.75;
+            font-weight: 300;
         }
         header {
-            background-color: #1D1E22;
-            color: #ffffff;
-            padding: 15px 20px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #eeeeee;
+            padding: 15px 40px;
             position: sticky;
             top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
         header h1 {
             margin: 0;
-            color: #E63946;
-            font-size: 24px;
+            font-size: 20px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #1D1E22;
         }
-        nav {
-            margin-top: 10px;
+        header h1 span {
+            color: #E63946;
         }
         nav a {
-            color: #ffffff;
+            color: #1D1E22;
             text-decoration: none;
-            margin-right: 15px;
-            font-weight: bold;
+            margin-left: 25px;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
         }
         nav a:hover {
             color: #E63946;
         }
-        main {
+        .divided > section {
+            border-bottom: 1px solid #eeeeee;
+        }
+        .wrapper {
+            padding: 60px 40px;
+            text-align: center;
+        }
+        .wrapper.invert {
+            background-color: #1D1E22;
+            color: #ffffff;
+        }
+        .inner {
             max-width: 1000px;
-            margin: 20px auto;
-            padding: 20px;
-            background-color: #ffffff;
+            margin: 0 auto;
         }
         h2 {
-            color: #E63946;
-            border-bottom: 2px solid #1D1E22;
-            padding-bottom: 5px;
-            margin-top: 30px;
-        }
-        .scheda-prodotto {
-            border: 1px solid #cccccc;
-            padding: 15px;
+            font-size: 32px;
+            font-weight: 300;
+            margin-top: 0;
             margin-bottom: 15px;
         }
-        .scheda-prodotto h3 {
+        .categoria-titolo {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #E63946;
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: block;
+        }
+        /* Griglia prodotti stile Story Items */
+        .items {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            border-top: 1px solid #eeeeee;
+            border-left: 1px solid #eeeeee;
+        }
+        .items section {
+            width: 50%;
+            box-sizing: border-box;
+            padding: 40px;
+            border-right: 1px solid #eeeeee;
+            border-bottom: 1px solid #eeeeee;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .items.full section {
+            width: 100%;
+        }
+        .items.tre-colonne section {
+            width: 33.33%;
+        }
+        .img-placeholder {
+            background-color: #f4f4f4;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777777;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+        .items h3 {
+            font-size: 22px;
+            font-weight: 400;
             margin-top: 0;
+            margin-bottom: 10px;
         }
         .prezzo {
-            font-weight: bold;
-            color: #E63946;
             font-size: 18px;
-        }
-        .servizio-box {
-            background-color: #1D1E22;
-            color: #ffffff;
-            padding: 20px;
-            margin-top: 30px;
-        }
-        .servizio-box h2 {
+            font-weight: 600;
             color: #E63946;
-            border-bottom: none;
-            margin-top: 0;
+            margin-top: 15px;
+        }
+        .button {
+            display: inline-block;
+            border: 1px solid #ffffff;
+            color: #ffffff;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: 20px;
+        }
+        .button:hover {
+            background-color: #E63946;
+            border-color: #E63946;
         }
         footer {
-            background-color: #1D1E22;
-            color: #ffffff;
+            padding: 50px 20px;
             text-align: center;
-            padding: 15px;
-            margin-top: 20px;
-            font-size: 14px;
+            font-size: 13px;
+            color: #777777;
+        }
+        @media (max-width: 768px) {
+            header { flex-direction: column; padding: 15px; }
+            nav { margin-top: 10px; }
+            nav a { margin: 0 8px; }
+            .items section, .items.tre-colonne section { width: 100%; }
         }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>UrbanStride S.r.l.</h1>
+        <h1>Urban<span>Stride</span></h1>
         <nav>
             <a href="index.html">Home</a>
             <a href="chi-siamo.html">Chi siamo</a>
@@ -95,64 +168,110 @@
         </nav>
     </header>
 
-    <main>
-        <h1>Catalogo Prodotti</h1>
+    <div id="wrapper" class="divided">
 
-        <h2>Categoria: Calzature</h2>
-        <div class="scheda-prodotto">
-            <h3>Scarpe da running "AeroPulse"</h3>
-            <p>[Segnaposto Immagine: Scarpe AeroPulse]</p>
-            <p><strong>Caratteristiche tecniche:</strong> Intersuola ad alta ammortizzazione, tomaia in mesh traspirante, suola ad alta aderenza per lunghe distanze su asfalto.</p>
-            <p class="prezzo">Prezzo: € 139,90</p>
-        </div>
-
-        <h2>Categoria: Abbigliamento</h2>
-        <div class="scheda-prodotto">
-            <h3>Maglia termica "DryFlow"</h3>
-            <p>[Segnaposto Immagine: Maglia DryFlow]</p>
-            <p><strong>Caratteristiche tecniche:</strong> Tessuto tecnico pratese traspirante, cuciture piatte anti-sfregamento, asciugatura rapida.</p>
-            <p class="prezzo">Prezzo: € 44,90</p>
-        </div>
-
-        <div class="scheda-prodotto">
-            <h3>Pantaloncini tecnici "FlexRun"</h3>
-            <p>[Segnaposto Immagine: Pantaloncini FlexRun]</p>
-            <p><strong>Caratteristiche tecniche:</strong> Tessuto ultraleggero elasticizzato, tasca interna posteriore con membrana anti-sudore per smartphone.</p>
-            <p class="prezzo">Prezzo: € 49,90</p>
-        </div>
-
-        <h2>Categoria: Accessori</h2>
-        <div class="scheda-prodotto">
-            <h3>Zaino idrico "HydroPack 10L"</h3>
-            <p>[Segnaposto Immagine: Zaino HydroPack 10L]</p>
-            <p><strong>Caratteristiche tecniche:</strong> Capacità 10 litri, spallacci ergonomici regolabili, sacca d'acqua da 1,5L integrata con valvola.</p>
-            <p class="prezzo">Prezzo: € 69,00</p>
-        </div>
-
-        <div class="scheda-prodotto">
-            <h3>Smartwatch sportivo "TrackPro V2"</h3>
-            <p>[Segnaposto Immagine: Smartwatch TrackPro V2]</p>
-            <p><strong>Caratteristiche tecniche:</strong> GPS integrato ad alta precisione, sensore ottico per battito cardiaco, monitoraggio del sonno, autonomia 14 giorni.</p>
-            <p class="prezzo">Prezzo: € 189,00</p>
-        </div>
-
-        <div class="scheda-prodotto">
-            <h3>Borraccia termica "SteelCool 750ml"</h3>
-            <p>[Segnaposto Immagine: Borraccia SteelCool 750ml]</p>
-            <p><strong>Caratteristiche tecniche:</strong> Acciaio inox a doppia parete sottovuoto, mantiene i liquidi freddi fino a 24 ore, tappo ermetico.</p>
-            <p class="prezzo">Prezzo: € 24,90</p>
-        </div>
-
-        <section class="servizio-box">
-            <h2>Servizio di Consulenza Personalizzata</h2>
-            <p>Non sai quale scarpa scegliere? Nel nostro punto vendita di Prato (o tramite video-consulenza online) i nostri esperti analizzano la tua postura e il tuo tipo di appoggio (neutro, pronatore o supinatore) per consigliarti la calzatura più sicura e performante.</p>
-            <p><strong>Condizioni di vendita:</strong> Spedizione gratuita in 24 ore su tutto il territorio nazionale e reso gratuito entro 30 giorni.</p>
+        <!-- Intestazione Catalogo -->
+        <section class="wrapper">
+            <div class="inner">
+                <h2>Catalogo Prodotti</h2>
+                <p>Attrezzatura tecnica selezionata per corsa su strada e fitness.</p>
+            </div>
         </section>
-    </main>
 
-    <footer>
-        <p>UrbanStride S.r.l. - Via Roma 142, 59100 Prato (PO) - P.IVA 01234567890</p>
-    </footer>
+        <!-- Categoria: Calzature -->
+        <section class="wrapper">
+            <div class="inner">
+                <span class="categoria-titolo">Categoria</span>
+                <h2>Calzature</h2>
+                <div class="items full">
+                    <section>
+                        <div>
+                            <div class="img-placeholder">[Segnaposto Immagine: Scarpe AeroPulse]</div>
+                            <h3>Scarpe da running "AeroPulse"</h3>
+                            <p><strong>Caratteristiche tecniche:</strong> Intersuola ad alta ammortizzazione, tomaia in mesh traspirante, suola ad alta aderenza per lunghe distanze su asfalto.</p>
+                        </div>
+                        <div class="prezzo">Prezzo: € 139,90</div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoria: Abbigliamento -->
+        <section class="wrapper">
+            <div class="inner">
+                <span class="categoria-titolo">Categoria</span>
+                <h2>Abbigliamento</h2>
+                <div class="items">
+                    <section>
+                        <div>
+                            <div class="img-placeholder">[Segnaposto Immagine: Maglia DryFlow]</div>
+                            <h3>Maglia termica "DryFlow"</h3>
+                            <p><strong>Caratteristiche tecniche:</strong> Tessuto tecnico pratese traspirante, cuciture piatte anti-sfregamento, asciugatura rapida.</p>
+                        </div>
+                        <div class="prezzo">Prezzo: € 44,90</div>
+                    </section>
+                    <section>
+                        <div>
+                            <div class="img-placeholder">[Segnaposto Immagine: Pantaloncini FlexRun]</div>
+                            <h3>Pantaloncini tecnici "FlexRun"</h3>
+                            <p><strong>Caratteristiche tecniche:</strong> Tessuto ultraleggero elasticizzato, tasca interna posteriore con membrana anti-sudore per smartphone.</p>
+                        </div>
+                        <div class="prezzo">Prezzo: € 49,90</div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categoria: Accessori -->
+        <section class="wrapper">
+            <div class="inner">
+                <span class="categoria-titolo">Categoria</span>
+                <h2>Accessori</h2>
+                <div class="items tre-colonne">
+                    <section>
+                        <div>
+                            <div class="img-placeholder">[Segnaposto Immagine: Zaino HydroPack 10L]</div>
+                            <h3>Zaino idrico "HydroPack 10L"</h3>
+                            <p><strong>Caratteristiche tecniche:</strong> Capacità 10 litri, spallacci ergonomici regolabili, sacca d'acqua da 1,5L integrata con valvola.</p>
+                        </div>
+                        <div class="prezzo">Prezzo: € 69,00</div>
+                    </section>
+                    <section>
+                        <div>
+                            <div class="img-placeholder">[Segnaposto Immagine: Smartwatch TrackPro V2]</div>
+                            <h3>Smartwatch sportivo "TrackPro V2"</h3>
+                            <p><strong>Caratteristiche tecniche:</strong> GPS integrato ad alta precisione, sensore ottico per battito cardiaco, monitoraggio del sonno, autonomia 14 giorni.</p>
+                        </div>
+                        <div class="prezzo">Prezzo: € 189,00</div>
+                    </section>
+                    <section>
+                        <div>
+                            <div class="img-placeholder">[Segnaposto Immagine: Borraccia SteelCool 750ml]</div>
+                            <h3>Borraccia termica "SteelCool 750ml"</h3>
+                            <p><strong>Caratteristiche tecniche:</strong> Acciaio inox a doppia parete sottovuoto, mantiene i liquidi freddi fino a 24 ore, tappo ermetico.</p>
+                        </div>
+                        <div class="prezzo">Prezzo: € 24,90</div>
+                    </section>
+                </div>
+            </div>
+        </section>
+
+        <!-- Servizio Consulenza (Sezione invertita stile Story) -->
+        <section class="wrapper invert">
+            <div class="inner">
+                <h2>Servizio di Consulenza Personalizzata</h2>
+                <p>Non sai quale scarpa scegliere? Nel nostro punto vendita di Prato (o tramite video-consulenza online) i nostri esperti analizzano la tua postura e il tuo tipo di appoggio (neutro, pronatore o supinatore) per consigliarti la calzatura più sicura e performante.</p>
+                <p><strong>Condizioni di vendita:</strong> Spedizione gratuita in 24 ore su tutto il territorio nazionale e reso gratuito entro 30 giorni.</p>
+                <a href="contatti.html" class="button">Prenota consulenza</a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>UrbanStride S.r.l. - Via Roma 142, 59100 Prato (PO) - P.IVA 01234567890</p>
+        </footer>
+
+    </div>
 
 </body>
 </html>
